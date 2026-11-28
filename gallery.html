@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Кафе Parisel у Береговому</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="brand-name">Parisel</span>
+                <span class="brand-sub" data-i18n="brand_sub">кафе-кондитерська</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link" data-i18n="nav_services">Меню</a>
+                <a href="gallery.html" class="nav-link active" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="gallery_page_title">Фотогалерея</h1>
+                <p data-i18n="gallery_page_subtitle">Атмосфера, інтер'єр та страви кафе Parisel у Береговому</p>
+            </div>
+        </section>
+
+        <section class="gallery-section section-padding">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/photo-01.png" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-02.jpg" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-03.jpg" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-04.jpg" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-05.webp" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-06.jpg" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-07.jpg" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-08.jpg" alt="Фото закладу Parisel" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <span class="footer-brand">Parisel</span>
+                <p data-i18n="footer_desc">Затишне кафе-кондитерська в історичному центрі Берегового.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts">Контакти</h4>
+                <p>вул. Богдана Хмельницького, 16, Берегове, 90200</p>
+                <p>Телефон: <a href="tel:+380666807677">+380 66 680 7677</a></p>
+                <p data-i18n="footer_hours">Пн-Нд: 09:00 - 21:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_links">Навігація</h4>
+                <ul class="footer-nav">
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; Parisel, Берегове. <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
