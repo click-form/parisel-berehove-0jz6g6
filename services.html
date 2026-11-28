@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Кафе Parisel у Береговому</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="brand-name">Parisel</span>
+                <span class="brand-sub" data-i18n="brand_sub">кафе-кондитерська</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link active" data-i18n="nav_services">Меню</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="menu_page_title">Наше меню</h1>
+                <p data-i18n="menu_page_subtitle">Традиційні закарпатські страви, європейська кухня та понад 40 видів свіжих десертів</p>
+            </div>
+        </section>
+
+        <section class="menu-section section-padding">
+            <div class="container">
+                <div class="menu-grid">
+                    <div class="menu-category-card">
+                        <h2 class="menu-cat-title" data-i18n="cat_soups">Перші страви</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_1">Бобгуляш</span>
+                                <span class="dish-price">175 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_2">Сирний крем-суп</span>
+                                <span class="dish-price">110 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category-card">
+                        <h2 class="menu-cat-title" data-i18n="cat_breakfasts">Сніданки</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_3">Банош на вершках з фетою та шкварками</span>
+                                <span class="dish-price">145 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_4">Омлет з беконом</span>
+                                <span class="dish-price">135 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category-card">
+                        <h2 class="menu-cat-title" data-i18n="cat_salads">Салати</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_5">Салат «Цезар»</span>
+                                <span class="dish-price">190 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_6">Салат «Грецький»</span>
+                                <span class="dish-price">160 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category-card">
+                        <h2 class="menu-cat-title" data-i18n="cat_pasta">Паста</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_7">Спагетті Болоньєзе</span>
+                                <span class="dish-price">180 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category-card">
+                        <h2 class="menu-cat-title" data-i18n="cat_meat">Страви з м'яса</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_8">Лоці-печенє</span>
+                                <span class="dish-price">210 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="dish-name" data-i18n="dish_9">М'ясо по-Берегівськи</span>
+                                <span class="dish-price">220 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="menu-highlight-banner">
+                    <div class="banner-text">
+                        <h3 data-i18n="banner_title">Власне кондитерське виробництво</h3>
+                        <p data-i18n="banner_desc">Пнад 40 найменувань свіжої випічки та десертів: фірмові еклери, макаруни, ніжні торти щодня до вашої кави.</p>
+                    </div>
+                    <div class="banner-img">
+                        <img src="images/photo-07.jpg" alt="Десерти та випічка Parisel" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <span class="footer-brand">Parisel</span>
+                <p data-i18n="footer_desc">Затишне кафе-кондитерська в історичному центрі Берегового.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts">Контакти</h4>
+                <p>вул. Богдана Хмельницького, 16, Берегове, 90200</p>
+                <p>Телефон: <a href="tel:+380666807677">+380 66 680 7677</a></p>
+                <p data-i18n="footer_hours">Пн-Нд: 09:00 - 21:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_links">Навігація</h4>
+                <ul class="footer-nav">
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; Parisel, Берегове. <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
